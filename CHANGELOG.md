@@ -1,9 +1,10 @@
 # Changelog
 
-## Unreleased
+## v0.2.0
 
 ### Enhancements
 
+* Update `two-face` to 0.5.3, which adds syntaxes for Caddyfile, COBOL and Cue, see [the upstream changelog](https://codeberg.org/CosmicHarper/two-face/src/branch/main/CHANGELOG.md#version-0-5-3-bat-0-27-0-2026-11-28)
 * File extensions are registered as code block names, for example `lean`, `rs` or `py`.
   Syntax names take precedence over file extensions.
 * Generic `entity.name` scopes, such as `entity.name.lean4`, are classified as `:name_entity` instead of `:name`.
